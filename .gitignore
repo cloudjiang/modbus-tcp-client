@@ -29,10 +29,11 @@ out/
 /.nb-gradle/
 
 ### VS Code ###
-.vscode/
 
 ### Maven ####
 target/
 
 ### Misc ###
 src/main/java/pse/modbustcpclient/Main.java
+config.bat
+node_modules
